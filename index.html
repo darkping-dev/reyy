@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f7eafa">
+<meta name="description" content="Reyyona için küçük bir sürpriz 💗">
+<title>A Little Dream for Reyyona 💗</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  font-family: Georgia, serif;
+  background: linear-gradient(145deg,#fff0f6,#eee7ff,#e3f3ff);
+  color: #51445e;
+  overflow-x: hidden;
+}
+
+#app {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 28px 20px;
+  position: relative;
+  isolation: isolate;
+}
+
+.star {
+  position: fixed;
+  color: #a98bc5;
+  animation: blink 2s infinite alternate;
+  pointer-events: none;
+  z-index: -1;
+}
+
+@keyframes blink {
+  to {
+    opacity: .3;
+    transform: scale(.8);
+  }
+}
+
+.screen {
+  width: 100%;
+  max-width: 430px;
+  text-align: center;
+  animation: appear .5s ease;
+}
+
+.hidden {
+  display: none !important;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+h1 {
+  font-size: clamp(42px,12vw,58px);
+  color: #684783;
+  margin: 15px 0;
+}
+
+h2 {
+  font-size: clamp(27px,8vw,34px);
+  color: #684783;
+  margin-bottom: 22px;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.9;
+  font-weight: 500;
+  color: #51445e;
+}
+
+.small-title {
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 4px;
+  color: #76528f;
+  margin-bottom: 15px;
+}
+
+.emoji {
+  font-size: 65px;
+  margin-bottom: 22px;
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  min-height: 54px;
+  border: 2px solid #80609e;
+  border-radius: 30px;
+  background: #80609e;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  margin-top: 14px;
+  padding: 14px 18px;
+  cursor: pointer;
+  font-family: Arial,sans-serif;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform .2s;
+}
+
+.btn:active {
+  transform: scale(.97);
+}
+
+.secondary {
+  background: white;
+  color: #59436e;
+  border-color: #b69bcf;
+}
+
+.panel {
+  width: 100%;
+  padding: 27px 21px;
+  background: rgba(255,255,255,.88);
+  border: 1px solid white;
+  border-radius: 24px;
+  box-shadow: 0 12px 35px #77638c20;
+}
+
+.footer {
+  margin-top: 35px;
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #655477;
+}
+
+.instagram {
+  display: block;
+  text-decoration: none;
+  margin-top: 15px;
+}
+
+@media (max-width: 360px) {
+  #app {
+    padding: 22px 16px;
+  }
+
+  .panel {
+    padding: 23px 17px;
+  }
+
+  p {
+    font-size: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div id="app">
+
+<span class="star" style="top:8%;left:9%">✦</span>
+<span class="star" style="top:17%;right:10%">✧</span>
+<span class="star" style="top:55%;left:5%">✧</span>
+<span class="star" style="top:75%;right:8%">✦</span>
+
+<!-- AÇILIŞ -->
+<section id="home" class="screen">
+  <div class="emoji">☁️</div>
+  <div class="small-title">A LITTLE DREAM FOR YOU</div>
+  <h1>Reyyona</h1>
+  <p>Senin için küçük bir şey hazırladım...</p>
+
+  <button class="btn" onclick="show('welcome')">
+    Küçük sürprizi aç ✨
+  </button>
+</section>
+
+<!-- MERHABA -->
+<section id="welcome" class="screen hidden">
+  <div class="emoji">🌷</div>
+  <h2>Merhaba Reyyona!</h2>
+
+  <p>
+    Bazen birine söylemek istediğin şeyleri
+    anlatmak biraz zor olabilir.
+    Ben de bunun için sana küçük bir köşe
+    hazırlamak istedim.
+  </p>
+
+  <button class="btn" onclick="show('letter')">
+    Devam et 💌
+  </button>
+</section>
+
+<!-- MEKTUP -->
+<section id="letter" class="screen hidden">
+  <div class="panel">
+    <div class="emoji">💌</div>
+
+    <div class="small-title">SADECE SANA</div>
+
+    <h2>Küçük bir mektup</h2>
+
+    <p><strong>Reyyona,</strong></p>
+
+    <p>
+      Seninle konuşmak, seni tanımak ve güzel
+      anılar biriktirmek benim için çok güzel
+      olurdu. Belki bu küçük website de sana
+      anlatmak istediğim şeyleri söylemenin
+      bir yoludur. 🌸
+    </p>
+
+    <p style="margin-top:18px;font-style:italic">
+      Ve şimdi sana sormak istediğim bir şey var...
+    </p>
+
+    <button class="btn" onclick="show('question')">
+      Son bir şey... ✨
+    </button>
+  </div>
+</section>
+
+<!-- ÇIKMA TEKLİFİ -->
+<section id="question" class="screen hidden">
+  <div class="emoji">🌙</div>
+
+  <div class="small-title">BİR SORUM VAR</div>
+
+  <h2>Reyyona,</h2>
+
+  <p style="font-size:23px;font-weight:bold">
+    Benimle çıkar mısın? 💗
+  </p>
+
+  <button class="btn" onclick="show('yes')">
+    Evet 💕
+  </button>
+
+  <button class="btn secondary" onclick="show('think')">
+    Biraz düşünmek istiyorum 🌷
+  </button>
+</section>
+
+<!-- EVET -->
+<section id="yes" class="screen hidden">
+  <div class="emoji">🌸💗☁️</div>
+
+  <h2>Çok mutlu oldum!</h2>
+
+  <p>
+    Reyyona, umarım birlikte çok güzel
+    anılar biriktiririz. 💗
+  </p>
+
+  <div class="panel" style="margin-top:25px">
+    <div class="emoji">📸</div>
+
+    <h2 style="font-size:24px;margin-bottom:12px">
+      Instagram'dan konuşalım!
+    </h2>
+
+    <p>@omerasr1907</p>
+
+    <a
+      class="instagram"
+      href="https://www.instagram.com/omerasr1907/"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <button class="btn" type="button">
+        Instagram'ıma git 💕
+      </button>
+    </a>
+  </div>
+</section>
+
+<!-- DÜŞÜNMEK İSTİYORUM -->
+<section id="think" class="screen hidden">
+  <div class="emoji">🌷</div>
+
+  <h2>Hiç acele yok!</h2>
+
+  <p>
+    Düşünmek için istediğin kadar zamanın var.
+    Ne cevap verirsen ver, dürüst olduğun için
+    teşekkür ederim. 💗
+  </p>
+</section>
+
+<div class="footer">
+  ♡ ✧ MADE WITH A LITTLE LOVE ✧ ♡
+</div>
+
+</div>
+
+<script>
+function show(id) {
+  document.querySelectorAll('.screen').forEach(screen => {
+    screen.classList.add('hidden');
+  });
+
+  const next = document.getElementById(id);
+
+  if (next) {
+    next.classList.remove('hidden');
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  }
+}
+</script>
+
+</body>
+</html>

@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#f7eafa">
-<meta name="description" content="Reyyona için küçük bir sürpriz 💗">
-<title>A Little Dream for Reyyona 💗</title>
+<meta name="theme-color" content="#fff0f4">
+<meta name="description" content="Reyyona için küçük bir sürpriz ❤️">
+<title>A Little Dream for Reyyona ❤️</title>
 
 <style>
 * {
@@ -18,7 +18,10 @@ body {
   min-height: 100vh;
   min-height: 100dvh;
   font-family: Georgia, serif;
-  background: linear-gradient(145deg,#fff0f6,#eee7ff,#e3f3ff);
+  background:
+    radial-gradient(circle at 15% 20%, #fff 0%, transparent 35%),
+    radial-gradient(circle at 85% 75%, #ffdce7 0%, transparent 40%),
+    linear-gradient(145deg,#fff8fc,#eee7ff,#fff0f3);
   color: #51445e;
   overflow-x: hidden;
 }
@@ -37,17 +40,47 @@ body {
 
 .star {
   position: fixed;
-  color: #a98bc5;
+  color: #d36c89;
   animation: blink 2s infinite alternate;
   pointer-events: none;
   z-index: -1;
 }
 
 @keyframes blink {
-  to {
-    opacity: .3;
-    transform: scale(.8);
+  to { opacity: .3; transform: scale(.8); }
+}
+
+.floating-heart {
+  position: fixed;
+  pointer-events: none;
+  z-index: -1;
+  color: #e98ba8;
+  opacity: .25;
+  font-size: 23px;
+  animation: heartFloat 9s linear infinite;
+}
+
+@keyframes heartFloat {
+  0% {
+    transform: translateY(110vh) rotate(0deg);
+    opacity: 0;
   }
+  15% { opacity: .35; }
+  85% { opacity: .35; }
+  100% {
+    transform: translateY(-15vh) rotate(35deg);
+    opacity: 0;
+  }
+}
+
+.bull-decoration {
+  position: fixed;
+  pointer-events: none;
+  z-index: -1;
+  font-size: 65px;
+  color: #d94d68;
+  opacity: .10;
+  filter: grayscale(.3);
 }
 
 .screen {
@@ -57,30 +90,22 @@ body {
   animation: appear .5s ease;
 }
 
-.hidden {
-  display: none !important;
-}
+.hidden { display: none !important; }
 
 @keyframes appear {
-  from {
-    opacity: 0;
-    transform: translateY(12px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
 h1 {
   font-size: clamp(42px,12vw,58px);
-  color: #684783;
+  color: #a84664;
   margin: 15px 0;
 }
 
 h2 {
   font-size: clamp(27px,8vw,34px);
-  color: #684783;
+  color: #a84664;
   margin-bottom: 22px;
 }
 
@@ -95,7 +120,7 @@ p {
   font-size: 11px;
   font-weight: bold;
   letter-spacing: 4px;
-  color: #76528f;
+  color: #b64e70;
   margin-bottom: 15px;
 }
 
@@ -108,9 +133,9 @@ p {
   display: block;
   width: 100%;
   min-height: 54px;
-  border: 2px solid #80609e;
+  border: 2px solid #bd607b;
   border-radius: 30px;
-  background: #80609e;
+  background: linear-gradient(110deg,#d97996,#a75e94);
   color: white;
   font-size: 15px;
   font-weight: bold;
@@ -119,33 +144,32 @@ p {
   cursor: pointer;
   font-family: Arial,sans-serif;
   -webkit-tap-highlight-color: transparent;
+  box-shadow: 0 5px 15px #c77b9630;
   transition: transform .2s;
 }
 
-.btn:active {
-  transform: scale(.97);
-}
+.btn:active { transform: scale(.97); }
 
 .secondary {
-  background: white;
-  color: #59436e;
-  border-color: #b69bcf;
+  background: #fff;
+  color: #9a4c6b;
+  border-color: #dca6b8;
 }
 
 .panel {
   width: 100%;
   padding: 27px 21px;
-  background: rgba(255,255,255,.88);
+  background: rgba(255,255,255,.91);
   border: 1px solid white;
   border-radius: 24px;
-  box-shadow: 0 12px 35px #77638c20;
+  box-shadow: 0 12px 35px #b8799630;
 }
 
 .footer {
   margin-top: 35px;
   font-size: 11px;
   letter-spacing: 3px;
-  color: #655477;
+  color: #9a536d;
 }
 
 .instagram {
@@ -155,17 +179,9 @@ p {
 }
 
 @media (max-width: 360px) {
-  #app {
-    padding: 22px 16px;
-  }
-
-  .panel {
-    padding: 23px 17px;
-  }
-
-  p {
-    font-size: 15px;
-  }
+  #app { padding: 22px 16px; }
+  .panel { padding: 23px 17px; }
+  p { font-size: 15px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -174,45 +190,21 @@ p {
     transition-duration: .01ms !important;
   }
 }
-
-  /* WHITE RED BULL + HEART AESTHETIC */
-
-body {
-  background:
-    radial-gradient(circle at 15% 20%, #ffffff 0%, transparent 35%),
-    radial-gradient(circle at 85% 75%, #ffdce7 0%, transparent 40%),
-    linear-gradient(145deg, #fff8fc, #eee7ff, #fff0f3);
-}
-
-.floating-heart {
-  position: fixed;
-  pointer-events: none;
-  z-index: -1;
-  color: #e98ba8;
-  opacity: .25;
-  animation: heartFloat 7s ease-in-out infinite;
-}
-
-@keyframes heartFloat {
-  0% { transform: translateY(100vh) rotate(0deg); }
-  100% { transform: translateY(-15vh) rotate(35deg); }
-}
-
-.bull-decoration {
-  position: fixed;
-  pointer-events: none;
-  z-index: -1;
-  font-size: 65px;
-  color: #d94d68;
-  opacity: .10;
-  transform: rotate(-15deg);
-}
 </style>
 </head>
 
 <body>
 
 <div id="app">
+
+<!-- ARKA PLAN SÜSLERİ -->
+<div class="bull-decoration" style="top:12%;right:3%">🐂</div>
+<div class="bull-decoration" style="bottom:12%;left:3%">🐂</div>
+
+<div class="floating-heart" style="left:12%;animation-delay:0s">♥</div>
+<div class="floating-heart" style="left:75%;animation-delay:3s">♡</div>
+<div class="floating-heart" style="left:45%;animation-delay:5s">♥</div>
+<div class="floating-heart" style="left:90%;animation-delay:7s">♡</div>
 
 <span class="star" style="top:8%;left:9%">✦</span>
 <span class="star" style="top:17%;right:10%">✧</span>
@@ -252,9 +244,7 @@ body {
 <section id="letter" class="screen hidden">
   <div class="panel">
     <div class="emoji">💌</div>
-
     <div class="small-title">SADECE SANA</div>
-
     <h2>Küçük bir mektup</h2>
 
     <p><strong>Reyyona,</strong></p>
@@ -280,9 +270,7 @@ body {
 <!-- ÇIKMA TEKLİFİ -->
 <section id="question" class="screen hidden">
   <div class="emoji">🌙</div>
-
   <div class="small-title">BİR SORUM VAR</div>
-
   <h2>Reyyona,</h2>
 
   <p style="font-size:23px;font-weight:bold">
@@ -301,7 +289,6 @@ body {
 <!-- EVET -->
 <section id="yes" class="screen hidden">
   <div class="emoji">🌸💗☁️</div>
-
   <h2>Çok mutlu oldum!</h2>
 
   <p>
@@ -331,10 +318,9 @@ body {
   </div>
 </section>
 
-<!-- DÜŞÜNMEK İSTİYORUM -->
+<!-- DÜŞÜNMEK -->
 <section id="think" class="screen hidden">
   <div class="emoji">🌷</div>
-
   <h2>Hiç acele yok!</h2>
 
   <p>
@@ -360,6 +346,7 @@ function show(id) {
 
   if (next) {
     next.classList.remove('hidden');
+
     window.scrollTo({
       top: 0,
       behavior: 'smooth'
